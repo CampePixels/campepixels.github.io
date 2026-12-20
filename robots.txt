@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://campepixels.github.io/sitemap.xml
