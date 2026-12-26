@@ -106,6 +106,7 @@ function calendly(address, title) {
 	url.searchParams.set('embed_domain', location.hostname);
 	url.searchParams.set('embed_type', 'Inline');
 	url.searchParams.set('hide_event_type_details', '1');
+	url.searchParams.set('utm_source', 'site'); // the CRM notes where the booking came from
 	$('reserva').replaceChildren(element('iframe', { src: url.href, title }));
 }
 
