@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agendar conversa gratuita | Campe Pixels</title>
+    <meta
+      name="description"
+      content="Escolha um horário para uma conversa gratuita de 30 minutos com o Lucas, da Campe Pixels, por vídeo no Google Meet."
+    />
+    <meta name="theme-color" content="#070B1A" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="canonical" href="https://campepixels.github.io/agendar.html" />
+    <link rel="preconnect" href="https://campepixels-worker.lucascampesatto.workers.dev" crossorigin />
+    <script src="agenda.js" defer></script>
+  </head>
+  <body class="agendar">
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header>
+      <a href="index.html"
+        ><img src="logo.svg" alt="Campe Pixels, início" width="415" height="83"
+      /></a>
+      <nav aria-label="Principal">
+        <a href="index.html">Início</a
+        ><a href="agendar.html" aria-current="page">Agendar</a
+        ><a href="index.html#contato">Contato</a
+        ><a href="privacy.html">Privacidade</a>
+      </nav>
+    </header>
+    <main id="conteudo">
+      <section class="doc-head" aria-labelledby="titulo">
+        <p class="eyebrow" aria-hidden="true">
+          [ campe pixels <b>/</b> agendar ]
+        </p>
+        <h1 id="titulo">Escolha um horário para conversar</h1>
+        <p class="lead">
+          São 30 minutos com o Lucas, por vídeo no Google Meet. A conversa é
+          gratuita e serve para entender o que você precisa.
+        </p>
+      </section>
+      <section class="agenda" id="agenda" aria-label="Agenda">
+        <p class="agenda-aviso" id="aviso" role="status">Buscando os horários…</p>
+        <div id="escolha" hidden>
+          <p class="agenda-nota topo">
+            Toque em um horário livre. Horário de Brasília.
+          </p>
+          <div class="semana">
+            <button type="button" id="antes" aria-label="Semana anterior">
+              <span aria-hidden="true">‹</span>
+            </button>
+            <h2 id="periodo" aria-live="polite"></h2>
+            <button type="button" id="depois" aria-label="Próxima semana">
+              <span aria-hidden="true">›</span>
+            </button>
+          </div>
+          <div class="dias" id="dias" role="group" aria-label="Dias da semana"></div>
+          <p class="so-leitor" id="dia" role="status"></p>
+          <div id="horas"></div>
+          <p class="agenda-nota">
+            Os horários marcados como “ocupado” não estão disponíveis.
+          </p>
+        </div>
+        <div id="confirmar" hidden>
+          <h2 id="escolhido" tabindex="-1"></h2>
+          <p class="agenda-nota" id="marcada" hidden>
+            O Calendly envia a confirmação para o seu e-mail.
+          </p>
+          <p class="agenda-nota" id="instrucao">
+            Para concluir a reserva, preencha seu nome e e-mail. Ela é feita
+            pelo Calendly, que usa esses dados para confirmar a conversa. Veja a
+            <a href="privacy.html#1-este-site">política de privacidade</a>.
+          </p>
+          <button type="button" class="cta alt" id="trocar">
+            Trocar horário
+          </button>
+          <div class="reserva" id="reserva"></div>
+        </div>
+        <noscript
+          ><p>
+            Para ver os horários aqui, ative o JavaScript. Você também pode
+            <a href="https://calendly.com/lucascampesatto/meeting"
+              >escolher um horário no Calendly</a
+            >.
+          </p></noscript
+        >
+      </section>
+      <section class="agenda-direct" aria-label="Outro jeito de falar com a gente">
+        <p>
+          Nenhum horário serve?
+          <a
+            href="https://ig.me/m/CampePixels"
+            rel="noopener"
+            target="_blank"
+            >Chame no Instagram</a
+          >.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <p class="foot-brand">
+        <img src="favicon.svg" alt="" width="28" height="28" /><span
+          >Campe Pixels</span
+        >
+        software lab
+      </p>
+      <div class="foot-row">
+        <p class="foot-links">
+          <a href="privacy.html">Política de Privacidade</a
+          ><a
+            href="https://instagram.com/CampePixels"
+            rel="noopener"
+            target="_blank"
+            >Instagram</a
+          ><a href="mailto:lucascampesatto@gmail.com"
+            >lucascampesatto@gmail.com</a
+          >
+        </p>
+        <p>© 2026 Campe Pixels</p>
+      </div>
+    </footer>
+  </body>
+</html>

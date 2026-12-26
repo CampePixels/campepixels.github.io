@@ -141,3 +141,44 @@ nav a{padding:0 10px;font-size:14px}
 .cta{width:100%;justify-content:center;padding:0 18px;font-size:16px}
 .cta-panel{margin-bottom:64px}.cta-box{border-radius:22px;padding:32px 22px}
 }
+/* agendar.html */
+.doc-head .lead{margin:22px 0 0;color:var(--suave);max-width:46ch}
+.agenda,.agenda-direct{max-width:var(--largura);margin:0 auto;padding:0 20px;scroll-margin-top:100px}
+.agenda [hidden]{display:none}
+.agenda-aviso{padding:28px 0;color:var(--suave)}
+#escolha,#confirmar{padding:28px;border:1px solid var(--linha);border-radius:28px;background:var(--cartao)}
+.agenda h2{font-size:clamp(20px,2.4vw,28px)}
+.agenda button:not(.cta){font:500 16px/1.2 var(--texto);color:var(--nevoa);background:transparent;border:1px solid var(--linha);
+border-radius:14px;min-height:48px;cursor:pointer;transition:border-color .25s,background .25s,color .25s}
+.agenda button:not(.cta):hover:enabled{border-color:var(--ciano);color:var(--ciano)}
+.agenda button:disabled{cursor:default}
+.semana{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px;text-align:center}
+.agenda .semana button{width:48px;font-size:24px}.semana button:disabled{opacity:.3}
+.dias{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.agenda .dias button{display:grid;gap:6px;justify-items:center;padding:12px 0}
+.dias span{font:500 12px/1 var(--mono);color:var(--grafite)}.dias b{font:700 20px/1 var(--display)}
+.dias button:disabled{border-color:transparent;opacity:.35}
+.dias .cheio b{color:var(--grafite);text-decoration:line-through}
+.agenda .dias button[aria-pressed="true"]{background:var(--roxo);border-color:var(--roxo);color:#fff}
+.dias button[aria-pressed="true"] span,.dias button[aria-pressed="true"] b{color:#fff}
+#horas h3{font-size:19px;margin:30px 0 0}#horas h3::first-letter,#escolhido::first-letter{text-transform:uppercase}
+#horas h4{font:500 13px/1 var(--mono);color:var(--grafite);margin:22px 0 12px}
+.horas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:10px}
+.horas button{width:100%;min-height:54px;font-weight:600}
+.agenda .horas button:enabled{border-color:color-mix(in srgb,var(--ciano) 55%,transparent)}
+.agenda .horas button:enabled:hover{background:color-mix(in srgb,var(--ciano) 12%,transparent)}
+.agenda .horas button:disabled{border-style:dashed;color:var(--grafite);font-weight:400}
+.horas small{display:block;font-size:12px;margin-top:3px}
+.agenda-nota{color:var(--suave);font-size:15px;margin:22px 0 0;max-width:62ch}
+.agenda-nota.topo{margin:0 0 18px;color:var(--nevoa)}
+.so-leitor{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%)}
+#escolhido{outline:none}
+#trocar{margin-top:18px;background:transparent;font-family:var(--texto);font-size:16px;cursor:pointer}
+.reserva{margin-top:22px;border-radius:18px;overflow:hidden;background:#fff}
+.reserva iframe{display:block;width:100%;height:960px;border:0;color-scheme:light}
+.agenda-direct{padding-top:28px;padding-bottom:80px;color:var(--suave)}
+@media (max-width:640px){
+.agenda{padding:0 10px;scroll-margin-top:128px}#escolha,#confirmar{padding:18px 12px;border-radius:22px}
+.agendar .doc-head{padding-top:48px}.dias{gap:4px}.agenda .dias button{border-radius:12px}.dias b{font-size:18px}
+.reserva{margin-left:-4px;margin-right:-4px}
+}
